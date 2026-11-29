@@ -17,20 +17,20 @@
    =========================================================================== */
 window.CONFIG = {
   // 1. IDENTIDADE DO EVENTO
-  nome: "Nome da Cliente",
+  nome: "Débora Clara",
   idade: "XV",
   dataEvento: "2027-07-03T19:30:00-03:00", // ISO com fuso do local do evento
   local: "Nome do espaço",
 
   // 2. CONTATOS E LINKS (substituir os exemplos, não reutilizar dados de clientes)
   whatsapp: {
-    numero: "", // DDI + DDD + número, APENAS DÍGITOS, ex.: 5588999999999
-    mensagem: "Olá! Gostaria de confirmar minha presença."
+    numero: "+558387050203", // DDI + DDD + número, APENAS DÍGITOS, ex.: 5588999999999
+    mensagem: "Olá! Gostaria de confirmar minha presença no aniversário da Débora."
   },
   mapa: "", // URL completa do Google Maps
   contatoStudio: {
-    numero: "", // WhatsApp do estúdio para o pop-up Info
-    mensagem: "Olá! Quero conhecer os convites da Premium Invites."
+    numero: "+5588988692212", // WhatsApp do estúdio para o pop-up Info
+    mensagem: "Olá! Vim pelo convite da Débora e gostaria de conhecer os convites da Premium Invites."
   },
   album: {
     ativo: false, // true APENAS quando o álbum tiver sido contratado
@@ -41,15 +41,15 @@ window.CONFIG = {
   // INFO é SEMPRE ATIVO por padrão e não precisa estar aqui.
   funcionalidades: {
     carta: true,
-    video: false,       // requer assets/video.mp4
-    musica: false,      // requer assets/musica.mp3
+    video: true,       // requer assets/video.mp4
+    musica: true,      // requer assets/musica.mp3
     confirmar: true,
     localizacao: true,
     manual: true,
     dresscode: true,
     presentes: true,
     contagem: false,
-    pix: false
+    pix: true
   },
 
   // 4. ARQUIVOS DAS ARTES (troque-os preservando os nomes para facilitar)
