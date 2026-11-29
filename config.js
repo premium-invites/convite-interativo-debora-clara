@@ -27,7 +27,7 @@ window.CONFIG = {
     numero: "+558387050203", // DDI + DDD + número, APENAS DÍGITOS, ex.: 5588999999999
     mensagem: "Olá! Gostaria de confirmar minha presença no aniversário da Débora."
   },
-  mapa: "", // URL completa do Google Maps
+  mapa: "https://www.google.com/maps/place/Vinttage+Casa+de+Eventos/@-7.1637195,-34.8692528,17z/data=!4m10!1m2!2m1!1sVinttage+Casa+de+Eventos!3m6!1s0x7ace9cfa13c71a5:0x49583301bfb4c765!8m2!3d-7.1637649!4d-34.8692134!15sChhWaW50dGFnZSBDYXNhIGRlIEV2ZW50b3NaGiIYdmludHRhZ2UgY2FzYSBkZSBldmVudG9zkgEWZnVuY3Rpb25fcm9vbV9mYWNpbGl0eZoBRENpOURRVWxSUVVOdlpFTm9kSGxqUmpsdlQycGtkMVZYVmxOVFJ6Rk9WbXBGTkZoNlVYaGlNbXhhVVZaU1RHVkhZeEFC4AEA-gEECEAQSA!16s%2Fg%2F11k9fh4mfp?hl=pt-BR&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D", // URL completa do Google Maps
   contatoStudio: {
     numero: "+5588988692212", // WhatsApp do estúdio para o pop-up Info
     mensagem: "Olá! Vim pelo convite da Débora e gostaria de conhecer os convites da Premium Invites."
