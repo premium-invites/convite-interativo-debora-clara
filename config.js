@@ -99,7 +99,7 @@ window.CONFIG = {
 
   // 7. PIX (botão em tela de presentes ou na página principal)
   pix: {
-    chave: "", // somente se funcionalidade pix estiver ativa
+    chave: "83991259177", // somente se funcionalidade pix estiver ativa
     tela: "presentes", // "presentes" ou "principal"
     texto: "Copiar chave Pix"
   },
