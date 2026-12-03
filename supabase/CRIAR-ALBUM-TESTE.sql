@@ -48,7 +48,7 @@ BEGIN
        AND length(trim(nome_convidado)) BETWEEN 1 AND 50
     )',
       'enviar_fotos_'||v_nome||'_teste', v_evento,
-      '^'||v_evento||'/framed/[^/]+[.](webp|jpg)$',
+      '^'||v_evento||'/framed/[^/]+[.](webp|jpg|jpeg)$',
       '^'||v_evento||'/original/[^/]+[.](jpg|jpeg|png|webp|heic|heif)$');
   END IF;
 
@@ -58,7 +58,7 @@ BEGIN
        AND (storage.foldername(name))[1] = %L
        AND (storage.foldername(name))[2] IN (''framed'',''thumbs'')
        AND array_length(storage.foldername(name),1)=2
-       AND lower(storage.extension(name)) IN (''webp'',''jpg'')
+       AND lower(storage.extension(name)) IN (''webp'',''jpg'',''jpeg'')
     )', 'upload_molduradas_'||v_nome||'_teste', v_evento);
   END IF;
 
@@ -70,14 +70,14 @@ BEGIN
        AND length(trim(nome_convidado)) BETWEEN 1 AND 50
     )',
       'enviar_fotos_'||v_nome||'_teste', v_evento,
-      '^'||v_evento||'/framed/[^/]+[.](webp|jpg)$',
+      '^'||v_evento||'/framed/[^/]+[.](webp|jpg|jpeg)$',
       '^'||v_evento||'/original/[^/]+[.](jpg|jpeg|png|webp|heic|heif)$');
   EXECUTE format('ALTER POLICY %I ON storage.objects WITH CHECK (
        bucket_id = ''fotos-eventos''
        AND (storage.foldername(name))[1] = %L
        AND (storage.foldername(name))[2] IN (''framed'',''thumbs'')
        AND array_length(storage.foldername(name),1)=2
-       AND lower(storage.extension(name)) IN (''webp'',''jpg'')
+       AND lower(storage.extension(name)) IN (''webp'',''jpg'',''jpeg'')
     )', 'upload_molduradas_'||v_nome||'_teste', v_evento);
 
   IF NOT EXISTS (SELECT 1 FROM pg_policies WHERE schemaname='storage' AND tablename='objects' AND policyname='upload_originais_'||v_nome||'_teste') THEN
